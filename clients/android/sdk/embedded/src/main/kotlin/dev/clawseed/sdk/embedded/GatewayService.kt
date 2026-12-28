@@ -40,7 +40,7 @@ class GatewayService : Service() {
     override fun onCreate() {
         super.onCreate()
         createNotificationChannel()
-        startForeground(NOTIFICATION_ID, buildNotification("Starting ClawSeed gateway..."))
+        startForeground(NOTIFICATION_ID, buildNotification("Starting BoobFace gateway..."))
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -78,15 +78,15 @@ class GatewayService : Service() {
 
     private fun createNotificationChannel() {
         val channel = NotificationChannel(
-            CHANNEL_ID, "ClawSeed Gateway",
+            CHANNEL_ID, "BoobFace Gateway",
             NotificationManager.IMPORTANCE_LOW,
-        ).apply { description = "ClawSeed gateway service" }
+        ).apply { description = "BoobFace gateway service" }
         getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
     }
 
     private fun buildNotification(text: String): Notification =
         NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("ClawSeed")
+            .setContentTitle("BoobFace")
             .setContentText(text)
             .setSmallIcon(android.R.drawable.ic_dialog_info)
             .setOngoing(true)

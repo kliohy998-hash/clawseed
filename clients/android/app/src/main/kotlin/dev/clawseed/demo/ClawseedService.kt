@@ -941,9 +941,9 @@ class ClawseedService : Service() {
 
     private fun createNotificationChannel() {
         val gatewayChannel = NotificationChannel(
-            CHANNEL_ID, "ClawSeed Gateway",
+            CHANNEL_ID, "BoobFace Gateway",
             NotificationManager.IMPORTANCE_LOW,
-        ).apply { description = "ClawSeed gateway service" }
+        ).apply { description = "BoobFace gateway service" }
 
         val taskNotificationChannel = NotificationChannel(
             CHANNEL_ID_TASKS, getString(R.string.svc_channel_tasks),
@@ -1115,7 +1115,7 @@ class ClawseedService : Service() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
         )
         return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("ClawSeed")
+            .setContentTitle("BoobFace")
             .setContentText(text)
             .setSmallIcon(android.R.drawable.ic_dialog_info)
             .setOngoing(true)

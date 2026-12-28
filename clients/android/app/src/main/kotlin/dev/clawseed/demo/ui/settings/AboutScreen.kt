@@ -91,7 +91,7 @@ internal fun AboutScreen(onBack: () -> Unit) {
             ) {
                 Image(icon, contentDescription = null, modifier = Modifier.size(76.dp))
                 Spacer(Modifier.height(12.dp))
-                Text("ClawSeed", style = MaterialTheme.typography.headlineSmall)
+                Text("BoobFace", style = MaterialTheme.typography.headlineSmall)
                 DetailValue("v${BuildConfig.VERSION_NAME}")
             }
             GroupCard(R.string.about_version_info) {

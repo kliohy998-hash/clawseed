@@ -71,7 +71,7 @@
     <string name="chat_compaction_failed">压缩不可用：%1$s</string>
     <string name="msg_response_estimates">最近一次请求 input（预估/实际，含工具）：%1$s · 工具约 %2$s tokens</string>
     <!-- ========== Common ========== -->
-    <string name="app_name">爪籽</string>
+    <string name="app_name">BoobFace</string>
     <string name="common_confirm">确定</string>
     <string name="common_cancel">取消</string>
     <string name="common_delete">删除</string>
@@ -777,7 +777,7 @@
     <string name="settings_downloaded">已下载: %1$s</string>
 
     <!-- ========== Service Notifications ========== -->
-    <string name="svc_notification_starting">启动 clawseed gateway…</string>
+    <string name="svc_notification_starting">启动 BoobFace gateway…</string>
     <string name="svc_notification_running">Gateway 运行中 :%1$d</string>
     <string name="svc_notification_chat_generating">正在生成对话回复…</string>
     <string name="svc_notification_start_failed">启动失败</string>
@@ -804,8 +804,8 @@
     <string name="svc_alarm_name_with_time">闹钟 %1$s</string>
     <string name="svc_alarm_message">闹钟响了</string>
     <string name="svc_dismiss_alarm">关闭闹钟</string>
-    <string name="svc_channel_gateway">ClawSeed Gateway</string>
-    <string name="svc_channel_gateway_desc">ClawSeed gateway 服务</string>
+    <string name="svc_channel_gateway">BoobFace Gateway</string>
+    <string name="svc_channel_gateway_desc">BoobFace gateway 服务</string>
     <string name="svc_channel_tasks">定时任务</string>
     <string name="svc_channel_tasks_desc">定时任务执行结果</string>
     <string name="svc_channel_reminder">任务提醒</string>
@@ -1118,7 +1118,7 @@
     <string name="permission_background_network_last_blocked">系统在 %1$s 限制了后台网络，息屏期间回复可能延迟；点击查看后台流量设置。</string>
     <string name="permission_status_system_settings">系统设置</string>
     <string name="permission_status_unknown">未知</string>
-    <string name="background_network_restricted_hint">后台期间系统限制了 ClawSeed 的后台网络。可前往 权限管理 → 后台网络 查看。</string>
+    <string name="background_network_restricted_hint">后台期间系统限制了 BoobFace 的后台网络。可前往 权限管理 → 后台网络 查看。</string>
     <string name="chat_send_mode">发送方式</string>
     <string name="chat_mode_steer">插话</string>
     <string name="chat_mode_steer_hint">不打断，AI 下一步会看到</string>

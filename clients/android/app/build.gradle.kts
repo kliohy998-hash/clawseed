@@ -56,14 +56,14 @@ android {
     }
 
     defaultConfig {
-        applicationId = "dev.clawseed.demo"
+        applicationId = "app.boobface.debug"
         // Isolate component instrumentation from the user's installed app and data.
         if (providers.gradleProperty("uiComponentTests").orNull == "true") {
             applicationIdSuffix = ".uitest"
         }
         minSdk = 26
         targetSdk = 37
-        versionCode = 33
+        versionCode = 34
         versionName = "2.5.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField("String", "BUILD_DATE", "\"$buildDate\"")

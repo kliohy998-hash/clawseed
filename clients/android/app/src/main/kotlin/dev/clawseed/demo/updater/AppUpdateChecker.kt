@@ -77,17 +77,17 @@ internal fun selectAndroidUpdate(
 /**
  * Checks GitHub Releases for a newer version of the app.
  *
- * APK naming convention: `clawseed-{version}-{abi}.apk`
+ * APK naming convention: `boobface-{version}-{abi}.apk`
  * where {abi} is arm64-v8a, x86_64, or armeabi-v7a.
  */
 class AppUpdateChecker(private val context: Context) {
 
     companion object {
         private const val RELEASES_API_URL =
-            "https://api.github.com/repos/lzx1413/clawseed/releases"
+            "https://api.github.com/repos/kliohy998-hash/clawseed/releases"
         private const val PAGE_SIZE = 100
         private const val MAX_PAGES = 5
-        internal const val APK_PREFIX = "clawseed-"
+        internal const val APK_PREFIX = "boobface-"
         internal const val APK_SUFFIX = ".apk"
 
         /** Map Android Build.SUPPORTED_ABIS to our APK ABI suffix. */

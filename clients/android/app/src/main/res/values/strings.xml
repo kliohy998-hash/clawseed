@@ -71,7 +71,7 @@
     <string name="chat_compaction_failed">Compression unavailable: %1$s</string>
     <string name="msg_response_estimates">Latest request input (estimate/exact, including tools): %1$s · Tools: ~%2$s tokens</string>
     <!-- ========== Common ========== -->
-    <string name="app_name">ClawSeed</string>
+    <string name="app_name">BoobFace</string>
     <string name="common_confirm">Confirm</string>
     <string name="common_cancel">Cancel</string>
     <string name="common_delete">Delete</string>
@@ -615,7 +615,7 @@
     <string name="settings_proot_runtime_title">Linux Runtime</string>
     <string name="settings_linux_runtime_backend">Preferred backend</string>
     <string name="first_run_runtime_title">Set up the Linux runtime</string>
-    <string name="first_run_runtime_desc">The Linux runtime lets ClawSeed run shell commands, Python and Node.js scripts, and command-line tools on this device. It is a large download, so Wi-Fi is recommended. You can skip this and install it later in Settings → Developer options → Linux runtime.</string>
+    <string name="first_run_runtime_desc">The Linux runtime lets BoobFace run shell commands, Python and Node.js scripts, and command-line tools on this device. It is a large download, so Wi-Fi is recommended. You can skip this and install it later in Settings → Developer options → Linux runtime.</string>
     <string name="first_run_runtime_install">Download and install</string>
     <string name="first_run_runtime_later">Later</string>
     <string name="first_run_runtime_error">Installation failed: %1$s</string>
@@ -777,7 +777,7 @@
     <string name="settings_downloaded">Downloaded: %1$s</string>
 
     <!-- ========== Service Notifications ========== -->
-    <string name="svc_notification_starting">Starting clawseed gateway…</string>
+    <string name="svc_notification_starting">Starting BoobFace gateway…</string>
     <string name="svc_notification_running">Gateway running :%1$d</string>
     <string name="svc_notification_chat_generating">Generating a chat response…</string>
     <string name="svc_notification_start_failed">Startup failed</string>
@@ -804,8 +804,8 @@
     <string name="svc_alarm_name_with_time">Alarm %1$s</string>
     <string name="svc_alarm_message">Alarm fired</string>
     <string name="svc_dismiss_alarm">Dismiss alarm</string>
-    <string name="svc_channel_gateway">ClawSeed Gateway</string>
-    <string name="svc_channel_gateway_desc">ClawSeed gateway service</string>
+    <string name="svc_channel_gateway">BoobFace Gateway</string>
+    <string name="svc_channel_gateway_desc">BoobFace gateway service</string>
     <string name="svc_channel_tasks">Scheduled Tasks</string>
     <string name="svc_channel_tasks_desc">Scheduled task execution results</string>
     <string name="svc_channel_reminder">Task Reminders</string>
@@ -1124,7 +1124,7 @@
     <string name="permission_background_network_last_blocked">System blocked background network at %1$s. Replies may be delayed while the screen is off; tap to review background data settings.</string>
     <string name="permission_status_system_settings">System settings</string>
     <string name="permission_status_unknown">Unknown</string>
-    <string name="background_network_restricted_hint">The system restricted ClawSeed background network while the app was in the background. Open Permission management → Background network to review.</string>
+    <string name="background_network_restricted_hint">The system restricted BoobFace background network while the app was in the background. Open Permission management → Background network to review.</string>
     <string name="chat_send_mode">Send mode</string>
     <string name="chat_mode_steer">Steer</string>
     <string name="chat_mode_steer_hint">The AI sees it at its next step, without interrupting</string>
