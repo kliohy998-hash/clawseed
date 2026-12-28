@@ -84,6 +84,11 @@ jobs:
 
       - name: Build bundled Linux, Node.js, Python and Git (arm64)
         if: inputs.include_proot
+        env:
+          # Upstream pins proot 5.1.107.105, which Termux rotated out of its
+          # repo; .106 is the current aarch64 build (SHA from Termux Packages).
+          PROOT_VERSION: 5.1.107.106
+          PROOT_SHA256: 0ac16044ed235e085e9f18ad834ae96220ef46d60a81449b60a65aa18de7c5fa
         run: |
           ./tools/build-proot-runtime.sh arm64-v8a build/proot-runtime-arm64
           sdkmanager "ndk;28.2.13676358"
